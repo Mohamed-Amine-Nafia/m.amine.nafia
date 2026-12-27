@@ -2,12 +2,17 @@
 
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+@font-face {
+  font-family: "Oliver";
+  src: url(".././assets/fonts/oliver.a.ttf");
+}
 
 @theme {
-  --color-primary: #f8f7f4;
-  --color-accent: #0057ff;
-  --color-grey: #212529;
+  --color-primary: #eeede9;
+  --color-ternary: #fdfdfd;
+  --color-accent: #ff6700;
+  --color-text-primary: #0b0c07;
   --color-light-grey: #868e96;
-
   --font-Manrope: "Manrope", sans-serif;
+  --font-Oliver: "Oliver", sans-serif;
 }
