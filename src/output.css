@@ -1415,6 +1415,9 @@
       width: 100%;
     }
   }
+  .active\:grow:active {
+    flex-grow: 1;
+  }
   @media (width >= 48rem) {
     .md\:top-1\/4 {
       top: calc(1 / 4 * 100%);
