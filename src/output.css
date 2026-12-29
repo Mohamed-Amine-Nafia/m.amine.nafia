@@ -1160,6 +1160,9 @@
   .text-primary {
     color: var(--color-primary);
   }
+  .text-slate-900 {
+    color: var(--color-slate-900);
+  }
   .text-ternary {
     color: var(--color-ternary);
   }
@@ -1403,6 +1406,12 @@
     .hover\:bg-red-500:hover {
       background-color: var(--color-red-500);
     }
+    .hover\:bg-text-primary:hover {
+      background-color: var(--color-text-primary);
+    }
+    .hover\:text-ternary:hover {
+      color: var(--color-ternary);
+    }
     .hover\:text-text-primary:hover {
       color: var(--color-text-primary);
     }
@@ -1603,6 +1612,10 @@
       font-size: var(--text-5xl);
       line-height: var(--tw-leading, var(--text-5xl--line-height));
     }
+    .md\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
     .md\:text-8xl {
       font-size: var(--text-8xl);
       line-height: var(--tw-leading, var(--text-8xl--line-height));
@@ -1654,6 +1667,10 @@
     .lg\:text-5xl {
       font-size: var(--text-5xl);
       line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    .lg\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
     }
   }
   .dark\:border-gray-900:where(.dark, .dark *) {
