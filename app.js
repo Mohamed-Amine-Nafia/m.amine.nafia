@@ -5,8 +5,8 @@ const overlay = document.querySelector(".overlay");
 
 const videoPlay = document.querySelector(".play-btn");
 
-const modeSwith = document.getElementById("mode-switch");
-const modeSwithDesktop = document.getElementById("mode-switch-desktop");
+// const modeSwith = document.getElementById("mode-switch");
+// const modeSwithDesktop = document.getElementById("mode-switch-desktop");
 
 const cards = Array.from(document.querySelectorAll(".card"));
 
@@ -30,15 +30,15 @@ hideNavbar.addEventListener("click", () => {
   toggleNavBar();
 });
 
-modeSwith.addEventListener("click", () => {
-  modeSwith.classList.toggle("translate-y-full");
-  addDark();
-});
+// modeSwith.addEventListener("click", () => {
+//   modeSwith.classList.toggle("translate-y-full");
+//   addDark();
+// });
 
-modeSwithDesktop.addEventListener("click", () => {
-  modeSwithDesktop.classList.toggle("translate-x-full");
-  addDark();
-});
+// modeSwithDesktop.addEventListener("click", () => {
+//   modeSwithDesktop.classList.toggle("translate-x-full");
+//   addDark();
+// });
 
 videoPlay.addEventListener("click", () => {
   document.getElementsByTagName("video")[0].classList.remove("hidden");

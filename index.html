@@ -8,9 +8,8 @@
       content="Mohamed Amine Nafia is a Frontend Developer specializing in building modern, responsive, and user-friendly web experiences with HTML, CSS, JavaScript, and React."
     />
     <title>Portfolio</title>
+    <link rel="stylesheet" href="./src/style.css" />
     <link rel="stylesheet" href="./src/output.css" />
-
-    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body class="w-full h-dvh font-Manrope scroll-smooth overflow-x-hidden">
     <div
@@ -22,16 +21,16 @@
       ></div>
       <!--HEADER-->
       <header
-        class="flex items-center sticky top-2 justify-between md:justify-center md:max-w-180 lg:max-w-220 md:mx-auto px-2 py-2 z-40 md:bg-ternary rounded-full md:px-2 md:pl-4"
+        class="flex items-center sticky top-0 md:top-2 left-2 right-2 justify-between md:justify-center md:max-w-180 lg:max-w-220 md:mx-auto px-6 py-2 z-40 text-ternary md:text-text-primary md:bg-ternary bg-text-primary backdrop-blur-2xl md:rounded-full md:px-2 md:pl-4"
       >
         <!--LOGO-->
         <div class="flex items-center font-Oliver text-3xl md:flex-1">
-          <h2>Amine.dev</h2>
+          <h2>amine</h2>
         </div>
         <!--MOBILE MENU-->
         <img
           id="menu"
-          class="w-9 md:hidden cursor-pointer dark:invert-100"
+          class="w-8 md:hidden cursor-pointer invert-100"
           src="./images/menu.svg"
           alt="menu"
         />
@@ -79,7 +78,7 @@
             class="bg-text-primary text-primary hover:bg-accent hover:text-text-primary text-xs font-medium py-1.5 px-1.5 pl-2 rounded-full whitespace-nowrap cursor-pointer duration-300 ease-linear inline-flex items-center gap-2"
             href="#contact"
             >Start a Project
-            <span class="bg-ternary text-text-primary rounded-full p-0.5">
+            <span class="bg-ternary text-text-primary rounded-full p-1">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="20"
@@ -87,7 +86,7 @@
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="2"
+                stroke-width="1.5"
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 class="lucide lucide-sparkle preview-icon"
@@ -194,7 +193,10 @@
           </div>
         </div>
         <div class="fixed bottom-3 right-5 animate-bounce z-50">
-          <a href="#"
+          <a
+            href="https://wa.me/212674815538"
+            target="_blank"
+            rel="noopener noreferrer"
             ><img
               class="w-28 md:w-32"
               src="/images/whatsapp.webp"
@@ -252,20 +254,23 @@
               class="w-6 invert-100 dark:invert-0"
               src="./images/message.svg"
               alt="message"
-            /><a href="#contact">Contacts</a>
+            /><a href="#contact">Contact</a>
           </li>
         </ul>
-        <div
+        <!-- <div
           class="bg-[url('/images/sunny.jpg')] h-19 w-8 rounded-full relative bg-cover bg-center bg-no-repeat dark:bg-[url('/images/night.jpg')] duration-300 ease-linear"
         >
           <span
             id="mode-switch"
             class="bg-accent dark:bg-yellow-500 w-8 h-8 left-0 rounded-full inline-block absolute border-2 border-transparent duration-300 ease-linear"
           ></span>
-        </div>
+        </div> -->
       </nav>
       <!--About me-->
       <section id="about-section" class="mt-32 text-grey relative bg-primary">
+        <div
+          class="absolute bg-linear-to-t from-primary to text-ternary bottom-0 left-0 md:h-20 lg:h-30 w-full z-30"
+        ></div>
         <div
           class="py-2 duration-300 ease-linear dark:text-primary md:py-3 md:text-lg dark:border-gray-900"
         >
@@ -279,9 +284,11 @@
             >
           </h3>
         </div>
-        <div class="mt-10 h-110 bg-transparent overflow-hidden relative">
+        <div
+          class="mt-10 h-95 md:h-140 bg-transparent overflow-hidden relative"
+        >
           <div
-            class="absolute bg-primary bottom-0 md:top-2/5 left-1/2 -translate-x-1/2 text-center w-full z-30 md:px-12 p-2"
+            class="absolute bg-primary bottom-0 top-2/8 md:top-1/4 left-1/2 -translate-x-1/2 text-center w-80 h-80 md:w-120 md:h-120 rounded-full flex flex-col justify-center items-center z-30 md:px-12 p-2"
           >
             <h4
               class="text-grey text-3xl md:text-4xl font-bold w-full dark:text-primary duration-300 ease-linear bg-transparent"
@@ -293,14 +300,14 @@
               >
             </h4>
             <p
-              class="text-gray-600 md:text-lg mt-3 text-center dark:text-gray-400 duration-300 ease-linear"
+              class="text-gray-600 text-xs md:text-lg mt-3 text-center dark:text-gray-400 duration-300 ease-linear"
             >
               Frontend developer focused on creating fast, responsive, and
               user-friendly web experiences that combine clean code with
               thoughtful design.
             </p>
             <a
-              class="inline-flex text-sm items-center font-medium bg-accent py-2 px-2 gap-1.5 rounded-full text-text-primary mt-4 duration-300 ease-linear md:mt-6 md:text-base md:py-2.5 md:px-3"
+              class="inline-flex text-sm items-center font-medium bg-accent py-2 px-2 gap-1.5 rounded-full text-text-primary mt-4 duration-300 ease-linear md:mt-6 md:text-base md:py-2.5 md:px-3 pl-4"
               href="#contact"
               >Let's build together
               <span class="bg-ternary p-1 text-text-primary rounded-full">
@@ -324,41 +331,41 @@
           </div>
           <div
             style="--quantity: 14"
-            class="bg-white/5 backdrop-blur-3xl rounded-full h-190 w-190 absolute left-1/2 top-0 md:top-2 -translate-x-1/2 items-container md:h-250 md:w-250 text-grey text-xs before:h-150 before:w-150 before:bg-primary before:content[''] before:absolute before:rounded-full before:left-1/2 before:top-1/2 before:-translate-x-1/2 before:-translate-y-1/2 before:z-10 z-20"
+            class="bg-ternary mt-5 md:mt-8 backdrop-blur-3xl rounded-full h-135 w-135 absolute left-1/2 top-0 md:top-2 -translate-x-1/2 items-container md:h-200 md:w-200 text-grey text-xs before:h-105 before:w-105 before:md:w-150 before:md:h-150 before:bg-primary before:content[''] before:absolute before:rounded-full before:left-1/2 before:top-1/2 before:-translate-x-1/2 before:-translate-y-1/2 before:z-10 z-20"
           >
             <div
               style="--position: 1"
               class="item flex items-center justify-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/css.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/css.png" alt="" />
               <!-- <span>Css</span> -->
             </div>
             <div
               style="--position: 2"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-9" src="/images/html.png" alt="" />
+              <img class="w-8 md:w-9" src="/images/html.png" alt="" />
               <!-- <span>Html</span> -->
             </div>
             <div
               style="--position: 3"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/git.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/git.png" alt="" />
               <!-- <span>Git</span> -->
             </div>
             <div
               style="--position: 4"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/tailwind.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/tailwind.png" alt="" />
               <!-- <span>Tailwindcss</span> -->
             </div>
             <div
               style="--position: 5"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/javascript.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/javascript.png" alt="" />
               <!-- <span>Javascript</span> -->
             </div>
             <div
@@ -366,7 +373,7 @@
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
               <img
-                class="w-10 md:w-10 dark:invert-100"
+                class="w-8 md:w-10 dark:invert-100"
                 src="/images/github-mono-64px.png"
                 alt=""
               />
@@ -376,7 +383,7 @@
               style="--position: 7"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/react.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/react.png" alt="" />
               <!-- <span>React</span> -->
             </div>
             <div
@@ -384,7 +391,7 @@
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
               <img
-                class="w-10 md:w-10"
+                class="w-8 md:w-10"
                 src="/images/bootstrap-64px.png"
                 alt=""
               />
@@ -394,14 +401,14 @@
               style="--position: 9"
               class="item flex justify-center items-center font-bold w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/gsap-64px.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/gsap-64px.png" alt="" />
               <!-- <span>Gsap</span> -->
             </div>
             <div
               style="--position: 10"
               class="item flex justify-center items-center font-bold gap-4 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/motion-64px.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/motion-64px.png" alt="" />
               <!-- <span>Framer Motion</span> -->
             </div>
             <div
@@ -409,7 +416,7 @@
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
               <img
-                class="w-10 md:w-10"
+                class="w-8 md:w-10"
                 src="/images/visual-studio-code-64px.png"
                 alt=""
               />
@@ -419,7 +426,7 @@
               style="--position: 12"
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
-              <img class="w-10 md:w-10" src="/images/axios-64px.png" alt="" />
+              <img class="w-8 md:w-10" src="/images/axios-64px.png" alt="" />
               <!-- <span>Axios</span> -->
             </div>
             <div
@@ -427,7 +434,7 @@
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
               <img
-                class="w-10 md:w-10"
+                class="w-8 md:w-10"
                 src="/images/material-ui-64px.png"
                 alt=""
               />
@@ -438,7 +445,7 @@
               class="item flex justify-center items-center font-bold gap-1.5 w-20 aspect-square"
             >
               <img
-                class="w-10 md:w-10 invert-100 dark:invert-0"
+                class="w-8 md:w-10 invert-100 dark:invert-0"
                 src="/images/shadcn-ui-64px.png"
                 alt=""
               />
@@ -448,18 +455,18 @@
         </div>
       </section>
       <!--MY SERVICES SECTION-->
-      <section id="services-section" class="bg-transparent">
+      <section id="services-section" class="bg-transparent mt-6 md:mt-20">
         <div
-          class="text-base font-medium py-2 duration-300 ease-linear md:py-3 md:text-lg relative bg-transparent"
+          class="text-base font-medium py-2 md:text-center duration-300 ease-linear md:py-3 md:text-lg relative bg-transparent"
         >
           <h3
-            class="text-8xl md:text-9xl md:text-center font-black opacity-65 text-black duration-100"
+            class="text-5xl pl-2 md:text-8xl font-black opacity-65 text-text-primary duration-100"
           >
-            S<span class="text-5xl text-gray-400 opacity-80">ERVICES</span>
+            <span class="text-5xl text-gray-400 opacity-80">MY</span>SERVICES
           </h3>
         </div>
         <!--SKILLS CONTAINER-->
-        <div class="card-wrapper gap-2 w-full bg-primary p-2 relative">
+        <div class="card-wrapper gap-2 w-full bg-primary md:mt-4 p-2 relative">
           <div
             class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
           >
@@ -572,12 +579,12 @@
         class="relative bg-primary dark:bg-slate-950 md:mt-32 text-grey"
       >
         <div
-          class="text-base font-medium py-2 duration-300 ease-linear dark:text-primary md:py-3 md:text-lg relative"
+          class="text-base font-medium py-2 md:text-center duration-300 ease-linear md:py-3 md:text-lg relative"
         >
           <h3
-            class="text-8xl font-black opacity-65 text-black dark:text-primary duration-100"
+            class="text-5xl md:text-8xl pl-2 font-black opacity-65 text-text-primary duration-100"
           >
-            P<span class="text-5xl text-gray-400 opacity-80">ROJECTS</span>
+            <span class="text-5xl text-gray-400 opacity-80">MY</span>PROJECTS
           </h3>
         </div>
         <div
@@ -588,7 +595,7 @@
         ></div>
         <!--Projects container-->
         <div
-          class="grid md:mt-8 grid-cols-1 gap-2 p-2 md:grid-cols-3 lg:grid-cols-4"
+          class="grid md:mt-4 grid-cols-1 gap-2 p-2 md:grid-cols-3 lg:grid-cols-4"
         >
           <div
             class="bg-gray-200/45 backdrop-blur-3xl rounded-lg dark:bg-gray-900/45 duration-300 ease-linear border border-gray-200 dark:border-gray-900 p-2 cursor-pointer flex flex-col"
@@ -787,18 +794,18 @@
         </div>
       </section>
       <!--CONTACT SECTION-->
-      <section id="contact" class="relative mt-12 md:mt-32 text-grey">
+      <section id="contact" class="relative mt-12 p-2 md:mt-32 text-grey">
         <div
-          class="text-base font-medium rounded-lg py-2 duration-300 ease-linear bg-primary dark:bg-slate-950 md:py-3 md:text-lg"
+          class="text-base font-medium md:text-center rounded-lg py-2 duration-300 ease-linear bg-primary dark:bg-slate-950 md:py-3 md:text-lg"
         >
           <h3
-            class="text-8xl font-black opacity-65 text-black whitespace-nowrap uppercase dark:text-primary"
+            class="text-8xl font-black opacity-65 text-black whitespace-nowrap uppercase"
           >
             Get<span class="text-3xl text-gray-400">In Touch</span>
           </h3>
         </div>
         <div class="mt-4 dark:text-primary flex justify-center">
-          <form class="w-full max-w-140 text-black dark:text-primary">
+          <form class="w-full md:max-w-170 text-black dark:text-primary">
             <div class="flex w-full gap-1.5">
               <input
                 type="text"
@@ -832,14 +839,11 @@
       </section>
       <!--FOOTER-->
       <footer
-        class="text-sm flex justify-center py-4 font-bold text-grey mt-4 dark:text-primary"
+        class="text-xs flex justify-center py-4 font-bold mt-4 text-text-primary"
       >
-        <p
-          class="w-fit border-b-2 border-grey dark:border-primary pb-1"
-          id="footer-date"
-        ></p>
+        <p class="w-fit border-b-2 border-grey pb-1" id="footer-date"></p>
       </footer>
     </div>
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
   </body>
 </html>
