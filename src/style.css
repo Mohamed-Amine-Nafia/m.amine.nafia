@@ -140,3 +140,18 @@
     transform: scale(1);
   }
 }
+.scroll-bar {
+  animation: fill 3s linear forwards;
+  scroll-behavior: smooth;
+  will-change: width;
+  animation-timeline: scroll();
+}
+
+@keyframes fill {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}

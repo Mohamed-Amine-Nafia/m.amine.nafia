@@ -1,7 +1,6 @@
 const menuBtn = document.getElementById("menu");
 const hideNavbar = document.getElementById("hide-navbar");
 const mobileNavbar = document.getElementById("mobile-navbar");
-const overlay = document.querySelector(".overlay");
 
 const videoPlay = document.querySelector(".play-btn");
 
@@ -16,7 +15,6 @@ const date = new Date();
 
 function toggleNavBar() {
   mobileNavbar.classList.toggle("-translate-x-50");
-  overlay.classList.toggle("hidden");
 }
 
 function addDark() {
@@ -28,6 +26,10 @@ menuBtn.addEventListener("click", () => {
 });
 hideNavbar.addEventListener("click", () => {
   toggleNavBar();
+});
+
+window.addEventListener("scroll", () => {
+  mobileNavbar.classList.add("-translate-x-50");
 });
 
 // modeSwith.addEventListener("click", () => {

@@ -15,13 +15,11 @@
     <div
       class="w-full min-h-screen mx-auto bg-primary duration-300 ease-linear"
     >
-      <!--OVERLAY-->
-      <div
-        class="overlay hidden duration-200 ease-linear fixed min-h-screen left-0 bottom-0 min-w-screen bg-white/5 dark:bg-black/5 backdrop-blur-lg z-50"
-      ></div>
+      <!--scrollbar-->
+      <div class="w-0 scroll-bar sticky z-50 top-0 left-0 bg-accent h-2"></div>
       <!--HEADER-->
       <header
-        class="flex items-center sticky top-0 md:top-2 left-2 right-2 justify-between md:justify-center md:max-w-180 lg:max-w-220 md:mx-auto px-6 py-2 z-40 text-ternary md:text-text-primary md:bg-ternary bg-text-primary backdrop-blur-2xl md:rounded-full md:px-2 md:pl-4"
+        class="flex items-center sticky top-2 md:top-2 left-2 right-2 justify-between md:justify-center md:max-w-180 lg:max-w-220 md:mx-auto px-6 py-2 z-40 text-ternary md:text-text-primary md:bg-ternary bg-slate-950 backdrop-blur-2xl md:rounded-full md:px-2 md:pl-4"
       >
         <!--LOGO-->
         <div class="flex items-center font-Oliver text-3xl md:flex-1">
@@ -209,7 +207,7 @@
       <nav
         role="navigation"
         id="mobile-navbar"
-        class="fixed flex -translate-x-50 flex-col items-center bottom-2 top-2 left-2 text-sm duration-500 ease-linear bg-primary backdrop-blur-2xl rounded-xl py-3.5 md:hidden dark:bg-slate-950 z-50"
+        class="fixed flex -translate-x-50 flex-col items-center bottom-0 top-0 left-0 text-sm duration-500 ease-linear bg-slate-950 backdrop-blur-2xl py-3.5 md:hidden z-50"
       >
         <div
           id="hide-navbar"
@@ -219,39 +217,37 @@
         </div>
         <img class="w-12" src="./images/logo_2.webp" alt="logo" />
         <ul
-          class="text-grey flex flex-col items-center justify-center gap-6 p-3.5 h-full dark:text-primary"
+          class="text-grey flex flex-col items-center justify-center gap-6 p-3.5 h-full text-ternary"
         >
           <li class="flex flex-col justify-center items-center gap-1">
-            <img
-              class="w-6 invert-100 dark:invert-0"
-              src="./images/house.svg"
-              alt="house"
-            /><a href="#intro-section">Home</a>
+            <img class="w-6 invert-0" src="./images/house.svg" alt="house" /><a
+              href="#intro-section"
+              >Home</a
+            >
+          </li>
+          <li class="flex flex-col justify-center items-center gap-1">
+            <img class="w-6 invert-0" src="./images/info.svg" alt="info" /><a
+              href="#about-section"
+              >About</a
+            >
           </li>
           <li class="flex flex-col justify-center items-center gap-1">
             <img
-              class="w-6 invert-100 dark:invert-0"
-              src="./images/info.svg"
-              alt="info"
-            /><a href="#about-section">About</a>
-          </li>
-          <li class="flex flex-col justify-center items-center gap-1">
-            <img
-              class="w-6 invert-0 dark:invert-100"
+              class="w-6 invert-100"
               src="./images/toolbox.svg"
               alt="info"
             /><a href="#services-section">Services</a>
           </li>
           <li class="flex flex-col items-center justify-center gap-1">
             <img
-              class="w-6 invert-100 dark:invert-0"
+              class="w-6 invert-0"
               src="./images/folder.svg"
               alt="folder"
             /><a href="#projects-section">Projects</a>
           </li>
           <li class="flex flex-col justify-center items-center gap-1">
             <img
-              class="w-6 invert-100 dark:invert-0"
+              class="w-6 invert-0"
               src="./images/message.svg"
               alt="message"
             /><a href="#contact">Contact</a>
@@ -275,7 +271,7 @@
           class="py-2 duration-300 ease-linear dark:text-primary md:py-3 md:text-lg dark:border-gray-900"
         >
           <h3
-            class="text-8xl md:text-9xl md:text-center text-black absolute -top-6 left-0 md:left-1/2 md:-translate-x-1/2 dark:text-primary font-black opacity-65 backdrop-blur-sm z-10"
+            class="text-8xl md:text-9xl md:text-center text-black absolute -top-6 left-0 md:left-1/2 md:-translate-x-1/2 dark:text-primary font-black opacity-65 backdrop-blur-sm z-10 p-2"
           >
             ABOUT
             <span
@@ -455,9 +451,12 @@
         </div>
       </section>
       <!--MY SERVICES SECTION-->
-      <section id="services-section" class="bg-transparent mt-6 md:mt-20">
+      <section
+        id="services-section"
+        class="bg-transparent mt-6 md:mt-20 flex flex-col items-center"
+      >
         <div
-          class="text-base font-medium py-2 md:text-center duration-300 ease-linear md:py-3 md:text-lg relative bg-transparent"
+          class="text-base font-medium w-full py-2 text-left md:text-center duration-300 ease-linear md:py-3 md:text-lg relative bg-transparent"
         >
           <h3
             class="text-5xl pl-2 md:text-8xl font-black opacity-65 text-text-primary duration-100"
@@ -466,117 +465,88 @@
           </h3>
         </div>
         <!--SKILLS CONTAINER-->
-        <div class="card-wrapper gap-2 w-full bg-primary md:mt-4 p-2 relative">
+        <div
+          class="flex md:max-w-200 gap-1 w-full p-2 md:justify-center bg-primary md:mt-8 relative"
+        >
           <div
-            class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
+            class="flex flex-col relative gap-1 border border-gray-300 rounded-lg p-2 overflow-hidden w-19 duration-300 ease-linear hover:grow"
           >
-            <div
-              class="bg-[#C13B1E] w-full aspect-square rounded-full absolute left-0 -top-1/2 z-30 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#FF7B6B] w-full aspect-square rounded-full absolute left-0 -top-1/3 z-20 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#FFC6A8] w-full aspect-square rounded-full absolute left-0 -top-1/6 z-10 blur-2xl"
-            ></div>
-
-            <p class="text-xs text-black z-40">
+            <div class="flex text-xs items-center gap-2">
+              <img class="md:w-8 w-6" src="./images/code.png" alt="" />
+            </div>
+            <h6 class="text-black whitespace-nowrap overflow-hidden">
+              Web Development
+            </h6>
+            <p class="text-[10px] text-light-grey overflow-hidden">
               Building modern, responsive websites that work smoothly.
             </p>
-            <h5 class="font-semibold text-sm text-black dark:text-primary z-40">
-              Web Development
-            </h5>
           </div>
           <div
-            class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
+            class="flex flex-col w-19 hover:grow relative gap-1 border border-gray-300 rounded-lg p-2 overflow-hidden duration-300 ease-linear"
           >
-            <div
-              class="bg-[#062A4A] w-full aspect-square rounded-full absolute left-0 -top-1/2 z-30 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#0D7F7B] w-full aspect-square rounded-full absolute left-0 -top-1/3 z-20 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#36D9C6] w-full aspect-square rounded-full absolute left-0 -top-1/6 z-10 blur-2xl"
-            ></div>
-
-            <p class="text-xs text-black z-40">
+            <div class="flex text-xs items-center gap-2">
+              <img class="md:w-6 w-4" src="./images/figma.png" alt="" />
+            </div>
+            <h6 class="text-black whitespace-nowrap overflow-hidden">
+              UI Implementation
+            </h6>
+            <p class="text-[10px] text-light-grey overflow-hidden">
               Transforming Figma designs and visual concepts into clean,
               pixel-perfect web interfaces.
             </p>
-            <h5 class="font-semibold text-sm text-black dark:text-primary z-40">
-              UI Implementation
-            </h5>
           </div>
           <div
-            class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
+            class="flex flex-col w-19 hover:grow relative gap-1 border border-gray-300 rounded-lg p-2 overflow-hidden duration-300 ease-linear"
           >
-            <div
-              class="bg-[#3A3732] w-full aspect-square rounded-full absolute left-0 -top-1/2 z-30 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#A89A8C] w-full aspect-square rounded-full absolute left-0 -top-1/3 z-20 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#E6D8C8] w-full aspect-square rounded-full absolute left-0 -top-1/6 z-10 blur-2xl"
-            ></div>
-
-            <p class="text-xs text-black z-40">
+            <div class="flex text-xs items-center gap-2">
+              <img class="md:w-8 w-6" src="./images/layout.png" alt="" />
+            </div>
+            <h6 class="whitespace-nowrap overflow-hidden text-black">
+              Dashboard Development
+            </h6>
+            <p class="text-[10px] text-light-grey overflow-hidden">
               Developing interactive admin dashboards with data visualization,
               management interfaces, and dynamic components.
             </p>
-            <h5 class="font-semibold text-sm text-black dark:text-primary z-40">
-              Dashboard Development
-            </h5>
           </div>
           <div
-            class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
+            class="flex flex-col relative gap-1 border border-gray-300 rounded-lg p-2 w-19 hover:grow duration-300 ease-linear overflow-hidden"
           >
-            <div
-              class="bg-[#2861FF] w-full aspect-square rounded-full absolute left-0 -top-1/2 z-30 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#C9A6FF] w-full aspect-square rounded-full absolute left-0 -top-1/3 z-20 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#6FC8FF] w-full aspect-square rounded-full absolute left-0 -top-1/6 z-10 blur-2xl"
-            ></div>
-
-            <p class="text-xs text-black z-40">
+            <div class="flex text-xs items-center gap-2">
+              <img
+                class="md:w-8 w-6"
+                src="./images/api-integration.png"
+                alt=""
+              />
+            </div>
+            <h6 class="text-black whitespace-nowrap overflow-hidden">
+              API Integration
+            </h6>
+            <p class="text-[10px] text-light-grey overflow-hidden">
               Connecting frontend applications to databases, APIs,
               authentication systems, and backend services.
             </p>
-            <h5 class="font-semibold text-sm text-black dark:text-primary z-40">
-              API Integration
-            </h5>
           </div>
           <div
-            class="flex flex-col justify-end relative gap-1 h-60 border border-gray-300 rounded-lg p-4 card overflow-hidden"
+            class="flex flex-col relative gap-1 w-19 hover:grow duration-300 ease-linear border border-gray-300 rounded-lg p-2 overflow-hidden"
           >
-            <div
-              class="bg-[#04a562] w-full aspect-square rounded-full absolute left-0 -top-1/2 z-30 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#38c080] w-full aspect-square rounded-full absolute left-0 -top-1/3 z-20 blur-2xl"
-            ></div>
-            <div
-              class="bg-[#6fffc3] w-full aspect-square rounded-full absolute left-0 -top-1/6 z-10 blur-2xl"
-            ></div>
-
-            <p class="text-xs text-black z-40">
+            <div class="flex text-xs items-center gap-2">
+              <img class="md:w-8 w-6" src="./images/shopify-256px.png" alt="" />
+            </div>
+            <h6 class="text-black whitespace-nowrap overflow-hidden">
+              E-commerce Development
+            </h6>
+            <p class="text-[10px] text-light-grey overflow-hidden">
               Creating online stores with product catalogs, shopping carts, user
               interfaces, and order management features.
             </p>
-            <h5 class="font-semibold text-sm text-black dark:text-primary z-40">
-              E-commerce Development
-            </h5>
           </div>
         </div>
       </section>
       <!--Projects section-->
       <section
         id="projects-section"
-        class="relative bg-primary dark:bg-slate-950 md:mt-32 text-grey"
+        class="relative bg-primary dark:bg-slate-950 md:mt-8 text-grey"
       >
         <div
           class="text-base font-medium py-2 md:text-center duration-300 ease-linear md:py-3 md:text-lg relative"
