@@ -1415,6 +1415,9 @@
       width: 100%;
     }
   }
+  .focus\:grow:focus {
+    flex-grow: 1;
+  }
   .active\:grow:active {
     flex-grow: 1;
   }

@@ -4,6 +4,8 @@ const mobileNavbar = document.getElementById("mobile-navbar");
 
 const videoPlay = document.querySelector(".play-btn");
 
+const services = document.querySelectorAll(".service");
+
 // const modeSwith = document.getElementById("mode-switch");
 // const modeSwithDesktop = document.getElementById("mode-switch-desktop");
 
@@ -54,3 +56,16 @@ window.addEventListener("scroll", () => {
 
 footerDate.innerText =
   "Copyright ©" + date.getFullYear() + "- All right reserved";
+
+const screenSize = window.innerWidth;
+
+if (screenSize < 1024) {
+  services.forEach((service) => {
+    service.addEventListener("click", function () {
+      services.forEach((service) => {
+        service.classList.remove("grow");
+      });
+      this.classList.add("grow");
+    });
+  });
+}
